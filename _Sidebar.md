@@ -5,4 +5,4 @@
   * [脚本示例 - 调试地图 a0000.dat.py](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E8%B0%83%E8%AF%95%E5%9C%B0%E5%9B%BE-a0000.dat.py-%E7%A4%BA%E4%BE%8B)
   * [脚本示例 - 数据](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E6%95%B0%E6%8D%AE%E8%84%9A%E6%9C%AC)
   * [脚本示例 - t_name.tbl](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-t_name.dat.py)
-  * [脚本对应地图](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E8%84%9A%E6%9C%AC----%E5%9C%B0%E5%9B%BE)
+  * [脚本对应地图](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E8%84%9A%E6%9C%AC%E5%AF%B9%E5%BA%94%E5%9C%B0%E5%9B%BE)
