@@ -6,3 +6,6 @@
   * [脚本示例 - 数据](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E6%95%B0%E6%8D%AE%E8%84%9A%E6%9C%AC)
   * [脚本示例 - t_name.tbl](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-t_name.dat.py)
   * [脚本对应地图](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A83-%E8%84%9A%E6%9C%AC%E5%AF%B9%E5%BA%94%E5%9C%B0%E5%9B%BE)
+
+* 闪轨4
+  * [分析日志](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A84---%E5%88%86%E6%9E%90%E6%97%A5%E5%BF%97)
