@@ -21,6 +21,7 @@ for %i in (*.dat) do @scena2py.py %i
 * t_name
 * t_attach
 * t_evtable
+* t_mons
 
 ```
 tbl2py.py t_name.tbl
