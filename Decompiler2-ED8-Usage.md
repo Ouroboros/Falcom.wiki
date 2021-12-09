@@ -17,7 +17,7 @@ for %i in (*.dat) do @scena2py.py %i
 
 ### tbl2py.py
 
-目前仅支持下列 tbl:
+目前支持下列 tbl:
 * t_name
 * t_attach
 * t_evtable
