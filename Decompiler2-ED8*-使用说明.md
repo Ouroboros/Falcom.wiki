@@ -1,0 +1,26 @@
+### scena2py.py
+
+```
+scena2py.py a0000.dat
+
+scena2py.py a0000.dat m3050.dat
+
+for %i in (*.dat) do @scena2py.py %i
+
+```
+
+### tbl2py.py
+
+目前仅支持下列 tbl:
+* t_name
+* t_attach
+* t_evtable
+
+```
+tbl2py.py t_name.tbl
+
+tbl2py.py t_name.tbl t_attach.tbl
+
+for %i in (*.tbl) do @tbl2py.py %i
+
+```
