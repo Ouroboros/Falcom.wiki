@@ -1,6 +1,8 @@
-### 需要 Python 3.10
+## 环境
 
-可以在 [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) 下载
+需要 Python 3.10，可以在 [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) 下载
+
+## 使用示例
 
 ### scena2py.py
 
