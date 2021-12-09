@@ -1,6 +1,6 @@
 ## 环境
 
-[Python 3.10+](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) 下载
+[Python 3.10+](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64)
 
 ## 示例
 
