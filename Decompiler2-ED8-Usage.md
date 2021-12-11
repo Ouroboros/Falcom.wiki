@@ -1,7 +1,9 @@
 ## 有什么用
 
-* 解析二进制脚本、数据文件，生成 py 文件
-* 运行 py 文件，会重新生成对应的二进制文件
+* 解析二进制文件，并生成同名的`.py`，支持
+  * 二进制脚本，`scripts\*.dat` 
+  * 数据文件，`text\*.tbl`
+* 执行`.py`文件，会重新生成对应的二进制文件
 * 目前支持
   * [闪之轨迹3](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [闪之轨迹4](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
