@@ -57,3 +57,42 @@ tbl2py.py t_name.tbl t_attach.tbl
 
 for %i in (*.tbl) do @tbl2py.py %i
 ```
+
+## 为什么有部分文件无法反汇编
+
+* 有些是`闪之轨迹1/2`直接复制过来的
+* 有些是包含无效数据，但是脚本里没有引用，所以对游戏没有影响
+* 以下是闪之轨迹3的损坏文件列表
+  * r4400
+  * chr_enemy_template
+  * mon_template
+  * mon000s
+  * mon037_c00
+  * mon042_c00
+  * mon042_c01
+  * mon046_c00
+  * ply000
+  * ply001
+  * rob013_c00
+* 以下是闪之轨迹4的损坏文件列表
+  * a0102
+  * a0104
+  * a0106
+  * a0108
+  * a2050
+  * chr_enemy_template
+  * mon_template
+  * mon000s
+  * mon027_c00
+  * mon037_c00
+  * mon042_c00
+  * mon042_c01
+  * mon046_c00
+  * mon093
+  * npcx03
+  * npcx04
+  * ply000
+  * ply001
+  * rob013_c00
+  * mon426
+  * rob030
