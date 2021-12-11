@@ -1,12 +1,13 @@
 ## 有什么用
 
-* 解析二进制文件，并生成同名的`.py`，支持
+* 反汇编二进制文件，并生成同名的`.py`，支持
   * 二进制脚本，`scripts\*.dat` 
   * 数据文件，`text\*.tbl`
 * 执行`.py`文件，会重新生成对应的二进制文件
 * 目前支持
   * [闪之轨迹3](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [闪之轨迹4](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
+* 反汇编结果在右边目录有例子
 
 
 ## 如何运行
