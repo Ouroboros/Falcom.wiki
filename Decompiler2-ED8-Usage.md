@@ -2,7 +2,7 @@
 
 ## Special thanks
 
-* Thank TwnKey for this work [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler) which saved me a lot of time in script analysis
+* Thank TwnKey for this work, [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler), which saved me a lot of time in script analysis
 * Analysis of TBL files has been helped by [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools) by nnguyen259 
 
 ## What's it for
