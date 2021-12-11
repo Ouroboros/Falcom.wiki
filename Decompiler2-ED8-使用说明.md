@@ -1,5 +1,11 @@
 ## [English Documentation](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage)
 
+## 特别鸣谢
+
+* 多亏了法国老哥 [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler) 的代码，省去了我非常多的工作
+* *.tbl 的解析参考了 [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
+
+
 ## 有什么用
 
 * 反汇编二进制文件，并生成同名的`.py`，支持
