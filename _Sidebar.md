@@ -1,5 +1,7 @@
 ## 目录
 
+* Usage
+  * [Decompiler2/ED8](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage#whats-it-for)
 * 使用说明
   * [Decompiler2/ED8](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage)
 * 闪轨3
