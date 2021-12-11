@@ -1,4 +1,4 @@
-## [English Documentation](#whats-it-for)
+## [English Documentation](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage)
 
 ## 有什么用
 
