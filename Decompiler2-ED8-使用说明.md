@@ -2,8 +2,8 @@
 
 ## 特别鸣谢
 
-* 脚本方面多亏了法国老哥 [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler) 的代码，省去了我非常多的工作
-* *.tbl 的解析参考了 [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
+* 脚本方面多亏了 TwnKey 的 [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)，省去了我非常多的工作
+* *.tbl 的解析参考了 nnguyen259 的 [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
 
 
 ## 有什么用
