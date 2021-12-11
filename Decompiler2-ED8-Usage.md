@@ -1,3 +1,5 @@
+## [中文文档](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+
 ## What's it for
 
 * Disassemble the binary and generate a `.py` of the same name, supporting the following file types:
