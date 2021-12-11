@@ -27,7 +27,7 @@
 2. 安装 [PyLibs](https://github.com/Ouroboros/PyLibs)（Release 里的已经打包了），如果你会用 pip
       * `pip install git+https://github.com/Ouroboros/PyLibs`
       * `pip install <Local/Path/To/PyLibs>`
-3. 如果 Python 是从官网安装的，需要在 [系统环境变量](https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/) 里增加一条`PYTHONPATH`，值是`<FalcomRepo>\Decompiler2`
+3. 如果 Python 是从官网安装的，需要在 [系统环境变量](https://www.geeksforgeeks.org/pythonpath-environment-variable-in-python/) 里增加一条`PYTHONPATH`，值是`<FalcomRepo>\Decompiler2`
 
    如果是在 Release 下载的，需要修改`py.bat`里的`Decompiler2`目录，然后运行`py.bat`启动 Python
 
