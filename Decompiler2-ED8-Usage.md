@@ -1,3 +1,5 @@
+## [English Documentation](#whats-it-for)
+
 ## 有什么用
 
 * 反汇编二进制文件，并生成同名的`.py`，支持
@@ -133,14 +135,14 @@ You can either
 2. (Skip when choosing the pre-packed package) Install [PyLibs](https://github.com/Ouroboros/PyLibs):
       * `pip install git+https://github.com/Ouroboros/PyLibs`
       * `pip install <Local/Path/To/PyLibs>`
-3. If Python was installed from the official site, you need to add a `PYTHONPATH` with value `<FalcomRepo>\Decompiler2`.
+3. If Python was installed from the official site, you need to [add an Environment Variable](https://www.geeksforgeeks.org/pythonpath-environment-variable-in-python/) with the name `PYTHONPATH` and value `<FalcomRepo>\Decompiler2`.
 
    If you downloaded it from Release, you need to modify the `Decompiler2` directory in `py.bat`, and then run `py.bat` to start Python
 
 
 ## How to use
 
-* If you installed Python from the official website and it has `.py` associated with it, you can use `.py` as `.exe`, double-click or drag and drop it onto the Python EXE.
+* If you installed Python from the official website and it has `.py` associated with it, you can use `.py` as `.exe`, double-click or drag and drop it onto the .py files.
 * If you downloaded it from Release, you need to run `py.bat scena2py.py` in `cmd`.
 * RTFM for CLI basics
 
