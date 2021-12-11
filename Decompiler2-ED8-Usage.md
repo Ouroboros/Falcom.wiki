@@ -122,16 +122,16 @@ for %i in (*.tbl) do @tbl2py.py %i
 
 ## Prerequisites
 
-Requires Pyhton 3.10 or newer, ** not supported on systems prior to Windows 10 since Python 3.9 **
+Requires Pyhton 3.10 or newer, **not supported on systems prior to Windows 10 since Python 3.9**
 
 You can either
 1. go to [Official Site](https://www.python.org/downloads/) to download Python
-2. go to [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) to download a pre-packed Python w/ all dependencies
+2. go to [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) to download a pre-packed Python with all dependencies
 
 
 ## How to install
 
-1. Clone or [Download](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) this repository to the directory `<FalcomRepo>`. 2.
+1. Clone or [Download](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) this repository to the directory `<FalcomRepo>`.
 2. (Skip when choosing the pre-packed package) Install [PyLibs](https://github.com/Ouroboros/PyLibs):
       * `pip install git+https://github.com/Ouroboros/PyLibs`
       * `pip install <Local/Path/To/PyLibs>`
@@ -142,7 +142,7 @@ You can either
 
 ## How to use
 
-* If you installed Python from the official website and it has `.py` associated with it, you can use `.py` as `.exe`, double-click or drag and drop it onto the .py files.
+* If you installed Python from the official website and it has `.py` associated with it, you can use `.py` as `.exe`, double-click or drag and drop files onto the .py files.
 * If you downloaded it from Release, you need to run `py.bat scena2py.py` in `cmd`.
 * RTFM for CLI basics
 
