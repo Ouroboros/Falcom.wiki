@@ -9,7 +9,7 @@
 
 ## 如何运行
 
-需要 Pyhton 3.10 或更新版本
+需要 Pyhton 3.10 或更新版本，**从 Python 3.9 开始不支持 Windows 10 之前的系统**
 
 你可以
 1. 到 [官网](https://www.python.org/downloads/) 下载
