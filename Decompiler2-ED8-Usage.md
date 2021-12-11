@@ -18,7 +18,7 @@
 
 ## 如何安装
 
-1. 首先 Clone 本 repo 到目录 `<FalcomRepo>`
+1. 首先 Clone 或者 [下载](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) 本 repo 到目录 `<FalcomRepo>`
 2. 把 [PyLibs](https://github.com/Ouroboros/PyLibs) 里的 `ml.py`和`ouroboros`下载到`<Python>\Lib\site-packages`
 3. 如果 Python 是从官网安装的，需要在 [系统环境变量](https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/) 里增加一条`PYTHONPATH`，值是`<FalcomRepo>\Decompiler2`
 
