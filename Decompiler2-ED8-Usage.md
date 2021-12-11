@@ -22,17 +22,19 @@
 ## 如何安装
 
 1. 首先 Clone 或者 [下载](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) 本 repo 到目录 `<FalcomRepo>`
-2. 把 [PyLibs](https://github.com/Ouroboros/PyLibs) 里的 `ml.py`和`ouroboros`下载到`<Python>\Lib\site-packages`
+2. 安装 [PyLibs](https://github.com/Ouroboros/PyLibs)（Release 里的已经打包了），如果你会用 pip
+      * `pip install git+https://github.com/Ouroboros/PyLibs`
+      * `pip install <Local/Path/To/PyLibs>`
 3. 如果 Python 是从官网安装的，需要在 [系统环境变量](https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/) 里增加一条`PYTHONPATH`，值是`<FalcomRepo>\Decompiler2`
 
-   如果是在 Release 下载的，需要把`py.bat`里`Decompiler2`的目录改一下，然后运行`py.bat`启动
+   如果是在 Release 下载的，需要把`py.bat`里`Decompiler2`的目录改一下，然后运行`py.bat`启动 Python
 
 
 ## 如何使用
 
 * 如果是在官网安装的，并且已经关联`.py`，那就可以把`.py`当成`.exe`来用，双击、拖曳都可以
 * 如果是在 Release 下载的，就需要在`cmd`里运行`py.bat scena2py.py`
-* 命令行的基础知识就不在这啰嗦了
+* 命令行的基础知识就不啰嗦了
 
 
 ### scena2py.py
