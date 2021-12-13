@@ -23,7 +23,7 @@ You can either
 
 ## How to install
 
-1. **[Switch to latest tag](https://github.com/Ouroboros/Falcom/tags)**, Clone or [Download](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) this repository to the directory `<FalcomRepo>`
+1. **[Switch to latest tag with number](https://github.com/Ouroboros/Falcom/tags)**, Clone or [Download](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) this repository to the directory `<FalcomRepo>`
 2. (Skip when choosing the pre-packed package) Install [PyLibs](https://github.com/Ouroboros/PyLibs):
       * `pip install git+https://github.com/Ouroboros/PyLibs`
       * `pip install <Local/Path/To/PyLibs>`
