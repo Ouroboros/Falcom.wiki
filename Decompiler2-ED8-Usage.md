@@ -1,10 +1,5 @@
 ## [中文文档](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
-## Special thanks
-
-* Thank TwnKey for this work, [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler), which saved me a lot of time in script analysis
-* Analysis of TBL files has been helped by [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools) by nnguyen259 
-
 ## What's it for
 
 * Disassemble the binary and generate a `.py` of the same name, supporting the following file types:
@@ -108,3 +103,8 @@ for %i in (*.tbl) do @tbl2py.py %i
   * rob013_c00
   * mon426
   * rob030
+
+## Credits
+
+* [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)
+* [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
