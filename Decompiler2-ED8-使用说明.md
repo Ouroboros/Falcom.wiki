@@ -24,7 +24,7 @@
 
 ## 如何安装
 
-1. **[切换到最新的 tag](https://github.com/Ouroboros/Falcom/tags)**，然后 Clone 或者 [下载](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) 本 repo 到目录 `<FalcomRepo>`
+1. **[切换到最新的带数字的 tag](https://github.com/Ouroboros/Falcom/tags)**，然后 Clone 或者 [下载](https://github.com/Ouroboros/Falcom/archive/refs/heads/master.zip) 本 repo 到目录 `<FalcomRepo>`
 2. 安装 [PyLibs](https://github.com/Ouroboros/PyLibs)（Release 里的已经打包了），如果你会用 pip
       * `pip install git+https://github.com/Ouroboros/PyLibs`
       * `pip install <Local/Path/To/PyLibs>`
