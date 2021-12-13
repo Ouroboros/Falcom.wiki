@@ -1,10 +1,5 @@
 ## [English Documentation](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage)
 
-## 特别鸣谢
-
-* 脚本方面多亏了 TwnKey 的 [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)，省去了我非常多的工作
-* *.tbl 的解析参考了 nnguyen259 的 [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
-
 
 ## 有什么用
 
@@ -109,3 +104,7 @@ for %i in (*.tbl) do @tbl2py.py %i
   * rob013_c00
   * mon426
   * rob030
+
+## 特别鸣谢
+* [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)
+* [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
