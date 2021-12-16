@@ -108,3 +108,4 @@ for %i in (*.tbl) do @tbl2py.py %i
 
 * [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)
 * [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
+* [CS3_TableEditor](https://github.com/ijedi1234/CS3_TableEditor)
