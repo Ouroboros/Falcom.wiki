@@ -1,5 +1,10 @@
 ## [English Documentation](https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage)
 
+## 特别鸣谢
+* [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)
+* [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
+* [CS3_TableEditor](https://github.com/ijedi1234/CS3_TableEditor)
+
 
 ## 有什么用
 
@@ -104,8 +109,3 @@ for %i in (*.tbl) do @tbl2py.py %i
   * rob013_c00
   * mon426
   * rob030
-
-## 特别鸣谢
-* [SenScriptsDecompiler](https://github.com/TwnKey/SenScriptsDecompiler)
-* [ColdSteel3Tools](https://github.com/nnguyen259/ColdSteel3Tools)
-* [CS3_TableEditor](https://github.com/ijedi1234/CS3_TableEditor)
