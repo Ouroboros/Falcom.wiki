@@ -13,8 +13,9 @@
   * Data: `text\*.tbl`
 * Execute the generated `.py` files, which will regenerate the corresponding binaries
 * Currently supports
-  * [Trails of Cold Steel 3](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
-  * [Trails of Cold Steel 4](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
+  * [Trails of Cold Steel 3 / Sen no Kiseki Ⅲ / 閃の軌跡 Ⅲ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
+  * [Trails of Cold Steel 4 / Sen no Kiseki IV / 閃の軌跡 Ⅳ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
+  * [Trails into Reverie / Hajimari no Kiseki / 創はじまりの軌跡](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
 * Check the sidebar on the right for sample output
 
 
@@ -57,12 +58,6 @@ for %i in (*.dat) do @scena2py.py %i
 
 ### tbl2py.py
 
-The following tbl's are currently supported:
-* t_name
-* t_attach
-* t_evtable
-* t_mons
-
 ```
 tbl2py.py t_name.tbl
 
@@ -73,7 +68,7 @@ for %i in (*.tbl) do @tbl2py.py %i
 
 ## Why some of the files can't be disassembled
 
-* Data is directly copied from `Trails of Cold Steel 1` or `Trails of Cold Steel 2`.
+* Data is directly copied from `Trails of Cold Steel 1 / 2 / 3`.
 * Data is invalid, but they are not used anywhere in the game thus does no harm
 * Corrupted files in Trails of Cold Steel 3
   * r4400
