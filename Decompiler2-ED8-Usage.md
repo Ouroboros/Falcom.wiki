@@ -15,7 +15,7 @@
 * Currently supports
   * [Trails of Cold Steel 3 / Sen no Kiseki Ⅲ / 閃の軌跡 Ⅲ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [Trails of Cold Steel 4 / Sen no Kiseki IV / 閃の軌跡 Ⅳ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
-  * [Trails into Reverie / Hajimari no Kiseki / 創はじまりの軌跡](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
+  * [Trails into Reverie / Hajimari no Kiseki / 創の軌跡](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
 * Check the sidebar on the right for sample output
 
 
