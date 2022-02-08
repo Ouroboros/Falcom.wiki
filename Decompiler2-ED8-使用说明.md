@@ -15,6 +15,7 @@
 * 目前支持
   * [闪之轨迹3](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [闪之轨迹4](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
+  * [创之轨迹](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
 * 反汇编结果在右边目录有例子
 
 
