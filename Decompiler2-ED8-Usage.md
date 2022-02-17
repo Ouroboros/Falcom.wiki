@@ -25,7 +25,7 @@ Requires Pyhton 3.10 or newer, **not supported on systems prior to Windows 10 si
 
 You can either
 1. go to [Official Site](https://www.python.org/downloads/) to download Python
-2. go to [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) to download a pre-packed Python with all dependencies
+2. go to [Release](https://github.com/Ouroboros/Falcom/releases/tag/python-3.10.0-embed-amd64) to download a pre-packed Python 3.10 with all dependencies
 
 
 ## How to install
