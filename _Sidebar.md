@@ -17,7 +17,7 @@
   * [脚本示例 - 调试地图 a0000.dat.py](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A84-%E8%B0%83%E8%AF%95%E5%9C%B0%E5%9B%BE-a0000.dat.py-%E7%A4%BA%E4%BE%8B)
   * [地图名](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A84-%E5%9C%B0%E5%9B%BE%E5%90%8D)
   * [t_place_cn](https://github.com/Ouroboros/Falcom/wiki/%E9%97%AA%E8%BD%A84-t_place)
-  * [t_place_en](https://github.com/Ouroboros/Falcom/wiki/ED84-t_place_en)
+  * [t_place_en](https://github.com/Ouroboros/Falcom/wiki/ED84-t_place)
 * 创之轨迹 / Trails into Reverie
   * [地图名](https://github.com/Ouroboros/Falcom/wiki/%E5%88%9B%E8%BD%A8-%E5%9C%B0%E5%9B%BE%E5%90%8D)
   * [t_place_cn](https://github.com/Ouroboros/Falcom/wiki/%E5%88%9B%E8%BD%A8-t_place)
