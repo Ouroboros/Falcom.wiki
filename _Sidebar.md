@@ -18,3 +18,4 @@
   * [t_place_en](https://github.com/Ouroboros/Falcom/wiki/ED84-t_place_en)
 * 创之轨迹
   * [地图名](https://github.com/Ouroboros/Falcom/wiki/%E5%88%9B%E8%BD%A8-%E5%9C%B0%E5%9B%BE%E5%90%8D)
+  * [t_place](https://github.com/Ouroboros/Falcom/wiki/%E5%88%9B%E8%BD%A8-t_place)
