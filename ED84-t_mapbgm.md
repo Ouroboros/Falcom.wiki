@@ -3,1427 +3,1427 @@ from Falcom.ED84.Parser.datatable import *
 
 entries = [
     MapBgmTableData(
-        mapId   = 'a0000',
+        map     = 'a0000',
         bgmId   = 0,
     ),
     MapBgmTableData(
-        mapId   = 'a0304',
+        map     = 'a0304',
         bgmId   = 80,
     ),
     MapBgmTableData(
-        mapId   = 't0000',
+        map     = 't0000',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0010',
+        map     = 't0010',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0020',
+        map     = 't0020',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0030',
+        map     = 't0030',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0040',
+        map     = 't0040',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0050',
+        map     = 't0050',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0060',
+        map     = 't0060',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0070',
+        map     = 't0070',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0080',
+        map     = 't0080',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0090',
+        map     = 't0090',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0100',
+        map     = 't0100',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0110',
+        map     = 't0110',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0120',
+        map     = 't0120',
         bgmId   = 180,
     ),
     MapBgmTableData(
-        mapId   = 't0200',
+        map     = 't0200',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0200',
+        map     = 't0200',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0210',
+        map     = 't0210',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0220',
+        map     = 't0220',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0230',
+        map     = 't0230',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0240',
+        map     = 't0240',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0250',
+        map     = 't0250',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0260',
+        map     = 't0260',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0270',
+        map     = 't0270',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0280',
+        map     = 't0280',
         bgmId   = 150,
     ),
     MapBgmTableData(
-        mapId   = 't0400',
+        map     = 't0400',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 't0410',
+        map     = 't0410',
         bgmId   = 505,
     ),
     MapBgmTableData(
-        mapId   = 't1000',
+        map     = 't1000',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1010',
+        map     = 't1010',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1020',
+        map     = 't1020',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1030',
+        map     = 't1030',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1040',
+        map     = 't1040',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1200',
+        map     = 't1200',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1210',
+        map     = 't1210',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1220',
+        map     = 't1220',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1230',
+        map     = 't1230',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1240',
+        map     = 't1240',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1400',
+        map     = 't1400',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1410',
+        map     = 't1410',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1420',
+        map     = 't1420',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't1430',
+        map     = 't1430',
         bgmId   = 181,
     ),
     MapBgmTableData(
-        mapId   = 't2000',
+        map     = 't2000',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2010',
+        map     = 't2010',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2020',
+        map     = 't2020',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2030',
+        map     = 't2030',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2040',
+        map     = 't2040',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2050',
+        map     = 't2050',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2060',
+        map     = 't2060',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2070',
+        map     = 't2070',
         bgmId   = 157,
     ),
     MapBgmTableData(
-        mapId   = 't2200',
+        map     = 't2200',
         bgmId   = 515,
     ),
     MapBgmTableData(
-        mapId   = 't3000',
+        map     = 't3000',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3010',
+        map     = 't3010',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3020',
+        map     = 't3020',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3021',
+        map     = 't3021',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3030',
+        map     = 't3030',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3200',
+        map     = 't3200',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3210',
+        map     = 't3210',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3220',
+        map     = 't3220',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3230',
+        map     = 't3230',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3240',
+        map     = 't3240',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3400',
+        map     = 't3400',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3410',
+        map     = 't3410',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3420',
+        map     = 't3420',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3430',
+        map     = 't3430',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3510',
+        map     = 't3510',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3520',
+        map     = 't3520',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3530',
+        map     = 't3530',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3550',
+        map     = 't3550',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3600',
+        map     = 't3600',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3610',
+        map     = 't3610',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3620',
+        map     = 't3620',
         bgmId   = 184,
     ),
     MapBgmTableData(
-        mapId   = 't3800',
+        map     = 't3800',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 't4000',
+        map     = 't4000',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4010',
+        map     = 't4010',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4020',
+        map     = 't4020',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4030',
+        map     = 't4030',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4040',
+        map     = 't4040',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4050',
+        map     = 't4050',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4060',
+        map     = 't4060',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 't4070',
+        map     = 't4070',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't4080',
+        map     = 't4080',
         bgmId   = 182,
     ),
     MapBgmTableData(
-        mapId   = 't9000',
+        map     = 't9000',
         bgmId   = 104,
     ),
     MapBgmTableData(
-        mapId   = 't9200',
+        map     = 't9200',
         bgmId   = 102,
     ),
     MapBgmTableData(
-        mapId   = 't5000',
+        map     = 't5000',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5010',
+        map     = 't5010',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5020',
+        map     = 't5020',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5030',
+        map     = 't5030',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5040',
+        map     = 't5040',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5050',
+        map     = 't5050',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't5060',
+        map     = 't5060',
         bgmId   = 170,
     ),
     MapBgmTableData(
-        mapId   = 't6000',
+        map     = 't6000',
         bgmId   = 177,
     ),
     MapBgmTableData(
-        mapId   = 't6010',
+        map     = 't6010',
         bgmId   = 177,
     ),
     MapBgmTableData(
-        mapId   = 't6020',
+        map     = 't6020',
         bgmId   = 177,
     ),
     MapBgmTableData(
-        mapId   = 't6030',
+        map     = 't6030',
         bgmId   = 177,
     ),
     MapBgmTableData(
-        mapId   = 't6040',
+        map     = 't6040',
         bgmId   = 177,
     ),
     MapBgmTableData(
-        mapId   = 't7000',
+        map     = 't7000',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7010',
+        map     = 't7010',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7020',
+        map     = 't7020',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7030',
+        map     = 't7030',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7040',
+        map     = 't7040',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7050',
+        map     = 't7050',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 't7060',
+        map     = 't7060',
         bgmId   = 176,
     ),
     MapBgmTableData(
-        mapId   = 'c0000',
+        map     = 'c0000',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0200',
+        map     = 'c0200',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0210',
+        map     = 'c0210',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0220',
+        map     = 'c0220',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0230',
+        map     = 'c0230',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0240',
+        map     = 'c0240',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0250',
+        map     = 'c0250',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0400',
+        map     = 'c0400',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0410',
+        map     = 'c0410',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0420',
+        map     = 'c0420',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0430',
+        map     = 'c0430',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0440',
+        map     = 'c0440',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0450',
+        map     = 'c0450',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0600',
+        map     = 'c0600',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0610',
+        map     = 'c0610',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0620',
+        map     = 'c0620',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0630',
+        map     = 'c0630',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0631',
+        map     = 'c0631',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0640',
+        map     = 'c0640',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0650',
+        map     = 'c0650',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0800',
+        map     = 'c0800',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0810',
+        map     = 'c0810',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0820',
+        map     = 'c0820',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c0830',
+        map     = 'c0830',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c1000',
+        map     = 'c1000',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c1010',
+        map     = 'c1010',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c1020',
+        map     = 'c1020',
         bgmId   = 158,
     ),
     MapBgmTableData(
-        mapId   = 'c1030',
+        map     = 'c1030',
         bgmId   = 502,
     ),
     MapBgmTableData(
-        mapId   = 'c1080',
+        map     = 'c1080',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'c1200',
+        map     = 'c1200',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c1210',
+        map     = 'c1210',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c1220',
+        map     = 'c1220',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c1230',
+        map     = 'c1230',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c1240',
+        map     = 'c1240',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c1250',
+        map     = 'c1250',
         bgmId   = 160,
     ),
     MapBgmTableData(
-        mapId   = 'c2000',
+        map     = 'c2000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'c2200',
+        map     = 'c2200',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'c2400',
+        map     = 'c2400',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'c2430',
+        map     = 'c2430',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'c3610',
+        map     = 'c3610',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'f0000',
+        map     = 'f0000',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f1000',
+        map     = 'f1000',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f1010',
+        map     = 'f1010',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f1020',
+        map     = 'f1020',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f3000',
+        map     = 'f3000',
         bgmId   = 174,
     ),
     MapBgmTableData(
-        mapId   = 'f3010',
+        map     = 'f3010',
         bgmId   = 174,
     ),
     MapBgmTableData(
-        mapId   = 'f3020',
+        map     = 'f3020',
         bgmId   = 174,
     ),
     MapBgmTableData(
-        mapId   = 'f3030',
+        map     = 'f3030',
         bgmId   = 174,
     ),
     MapBgmTableData(
-        mapId   = 'f4000',
+        map     = 'f4000',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4010',
+        map     = 'f4010',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4020',
+        map     = 'f4020',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4030',
+        map     = 'f4030',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4040',
+        map     = 'f4040',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4050',
+        map     = 'f4050',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4200',
+        map     = 'f4200',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4400',
+        map     = 'f4400',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4420',
+        map     = 'f4420',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f4430',
+        map     = 'f4430',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'f4440',
+        map     = 'f4440',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'f4450',
+        map     = 'f4450',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'f4460',
+        map     = 'f4460',
         bgmId   = 810,
     ),
     MapBgmTableData(
-        mapId   = 'f4600',
+        map     = 'f4600',
         bgmId   = 713,
     ),
     MapBgmTableData(
-        mapId   = 'f5000',
+        map     = 'f5000',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f5010',
+        map     = 'f5010',
         bgmId   = 166,
     ),
     MapBgmTableData(
-        mapId   = 'f6000',
+        map     = 'f6000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'r0000',
+        map     = 'r0000',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r0010',
+        map     = 'r0010',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r0090',
+        map     = 'r0090',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r0200',
+        map     = 'r0200',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r0210',
+        map     = 'r0210',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r0400',
+        map     = 'r0400',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r1000',
+        map     = 'r1000',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r1200',
+        map     = 'r1200',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r1210',
+        map     = 'r1210',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r1400',
+        map     = 'r1400',
         bgmId   = 253,
     ),
     MapBgmTableData(
-        mapId   = 'r1410',
+        map     = 'r1410',
         bgmId   = 253,
     ),
     MapBgmTableData(
-        mapId   = 'r2000',
+        map     = 'r2000',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r2200',
+        map     = 'r2200',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r2210',
+        map     = 'r2210',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r2220',
+        map     = 'r2220',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r2290',
+        map     = 'r2290',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r2400',
+        map     = 'r2400',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r2410',
+        map     = 'r2410',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r2420',
+        map     = 'r2420',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r2430',
+        map     = 'r2430',
         bgmId   = 155,
     ),
     MapBgmTableData(
-        mapId   = 'r2600',
+        map     = 'r2600',
         bgmId   = 262,
     ),
     MapBgmTableData(
-        mapId   = 'r2610',
+        map     = 'r2610',
         bgmId   = 262,
     ),
     MapBgmTableData(
-        mapId   = 'r2800',
+        map     = 'r2800',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'r3000',
+        map     = 'r3000',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r3010',
+        map     = 'r3010',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r3090',
+        map     = 'r3090',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r3200',
+        map     = 'r3200',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r3210',
+        map     = 'r3210',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r3400',
+        map     = 'r3400',
         bgmId   = 252,
     ),
     MapBgmTableData(
-        mapId   = 'r3410',
+        map     = 'r3410',
         bgmId   = 253,
     ),
     MapBgmTableData(
-        mapId   = 'r3420',
+        map     = 'r3420',
         bgmId   = 252,
     ),
     MapBgmTableData(
-        mapId   = 'r3430',
+        map     = 'r3430',
         bgmId   = 252,
     ),
     MapBgmTableData(
-        mapId   = 'r3450',
+        map     = 'r3450',
         bgmId   = 252,
     ),
     MapBgmTableData(
-        mapId   = 'r3500',
+        map     = 'r3500',
         bgmId   = 252,
     ),
     MapBgmTableData(
-        mapId   = 'r3600',
+        map     = 'r3600',
         bgmId   = 351,
     ),
     MapBgmTableData(
-        mapId   = 'r3690',
+        map     = 'r3690',
         bgmId   = 351,
     ),
     MapBgmTableData(
-        mapId   = 'r4600',
+        map     = 'r4600',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r5000',
+        map     = 'r5000',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r5200',
+        map     = 'r5200',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r6000',
+        map     = 'r6000',
         bgmId   = 260,
     ),
     MapBgmTableData(
-        mapId   = 'r7000',
+        map     = 'r7000',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r7010',
+        map     = 'r7010',
         bgmId   = 263,
     ),
     MapBgmTableData(
-        mapId   = 'r7020',
+        map     = 'r7020',
         bgmId   = 155,
     ),
     MapBgmTableData(
-        mapId   = 'r8000',
+        map     = 'r8000',
         bgmId   = 261,
     ),
     MapBgmTableData(
-        mapId   = 'm0500',
+        map     = 'm0500',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm0510',
+        map     = 'm0510',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm0590',
+        map     = 'm0590',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm0600',
+        map     = 'm0600',
         bgmId   = 351,
     ),
     MapBgmTableData(
-        mapId   = 'm0610',
+        map     = 'm0610',
         bgmId   = 366,
     ),
     MapBgmTableData(
-        mapId   = 'm0620',
+        map     = 'm0620',
         bgmId   = 366,
     ),
     MapBgmTableData(
-        mapId   = 'm0630',
+        map     = 'm0630',
         bgmId   = 366,
     ),
     MapBgmTableData(
-        mapId   = 'm1000',
+        map     = 'm1000',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1010',
+        map     = 'm1010',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1020',
+        map     = 'm1020',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1090',
+        map     = 'm1090',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1200',
+        map     = 'm1200',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1210',
+        map     = 'm1210',
         bgmId   = 352,
     ),
     MapBgmTableData(
-        mapId   = 'm1300',
+        map     = 'm1300',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm1310',
+        map     = 'm1310',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm1320',
+        map     = 'm1320',
         bgmId   = 369,
     ),
     MapBgmTableData(
-        mapId   = 'm1400',
+        map     = 'm1400',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'm1410',
+        map     = 'm1410',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'm1420',
+        map     = 'm1420',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'm1430',
+        map     = 'm1430',
         bgmId   = 353,
     ),
     MapBgmTableData(
-        mapId   = 'm1490',
+        map     = 'm1490',
         bgmId   = 351,
     ),
     MapBgmTableData(
-        mapId   = 'm2000',
+        map     = 'm2000',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2010',
+        map     = 'm2010',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2200',
+        map     = 'm2200',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2210',
+        map     = 'm2210',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2250',
+        map     = 'm2250',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2260',
+        map     = 'm2260',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2410',
+        map     = 'm2410',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2450',
+        map     = 'm2450',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2460',
+        map     = 'm2460',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2600',
+        map     = 'm2600',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2610',
+        map     = 'm2610',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm2650',
+        map     = 'm2650',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2660',
+        map     = 'm2660',
         bgmId   = 368,
     ),
     MapBgmTableData(
-        mapId   = 'm2810',
+        map     = 'm2810',
         bgmId   = 354,
     ),
     MapBgmTableData(
-        mapId   = 'm3000',
+        map     = 'm3000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'm3040',
+        map     = 'm3040',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'm4004',
+        map     = 'm4004',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'm5000',
+        map     = 'm5000',
         bgmId   = 363,
     ),
     MapBgmTableData(
-        mapId   = 'm5011',
+        map     = 'm5011',
         bgmId   = 363,
     ),
     MapBgmTableData(
-        mapId   = 'm5051',
+        map     = 'm5051',
         bgmId   = 363,
     ),
     MapBgmTableData(
-        mapId   = 'm5071',
+        map     = 'm5071',
         bgmId   = 363,
     ),
     MapBgmTableData(
-        mapId   = 'm5010',
+        map     = 'm5010',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5050',
+        map     = 'm5050',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5020',
+        map     = 'm5020',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5060',
+        map     = 'm5060',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5030',
+        map     = 'm5030',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5070',
+        map     = 'm5070',
         bgmId   = 367,
     ),
     MapBgmTableData(
-        mapId   = 'm5500',
+        map     = 'm5500',
         bgmId   = 366,
     ),
     MapBgmTableData(
-        mapId   = 'm5510',
+        map     = 'm5510',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5520',
+        map     = 'm5520',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5540',
+        map     = 'm5540',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5550',
+        map     = 'm5550',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5560',
+        map     = 'm5560',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5570',
+        map     = 'm5570',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5580',
+        map     = 'm5580',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm5590',
+        map     = 'm5590',
         bgmId   = 365,
     ),
     MapBgmTableData(
-        mapId   = 'm6000',
+        map     = 'm6000',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6010',
+        map     = 'm6010',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6020',
+        map     = 'm6020',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6030',
+        map     = 'm6030',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6040',
+        map     = 'm6040',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6050',
+        map     = 'm6050',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6090',
+        map     = 'm6090',
         bgmId   = 467,
     ),
     MapBgmTableData(
-        mapId   = 'm6500',
+        map     = 'm6500',
         bgmId   = 356,
     ),
     MapBgmTableData(
-        mapId   = 'm6510',
+        map     = 'm6510',
         bgmId   = 356,
     ),
     MapBgmTableData(
-        mapId   = 'm7000',
+        map     = 'm7000',
         bgmId   = 714,
     ),
     MapBgmTableData(
-        mapId   = 'm7010',
+        map     = 'm7010',
         bgmId   = 714,
     ),
     MapBgmTableData(
-        mapId   = 'm7020',
+        map     = 'm7020',
         bgmId   = 714,
     ),
     MapBgmTableData(
-        mapId   = 'm7400',
+        map     = 'm7400',
         bgmId   = 913,
     ),
     MapBgmTableData(
-        mapId   = 'm7410',
+        map     = 'm7410',
         bgmId   = 913,
     ),
     MapBgmTableData(
-        mapId   = 'm7420',
+        map     = 'm7420',
         bgmId   = 913,
     ),
     MapBgmTableData(
-        mapId   = 'm7430',
+        map     = 'm7430',
         bgmId   = 913,
     ),
     MapBgmTableData(
-        mapId   = 'm7600',
+        map     = 'm7600',
         bgmId   = 360,
     ),
     MapBgmTableData(
-        mapId   = 'm7610',
+        map     = 'm7610',
         bgmId   = 360,
     ),
     MapBgmTableData(
-        mapId   = 'm7620',
+        map     = 'm7620',
         bgmId   = 360,
     ),
     MapBgmTableData(
-        mapId   = 'm8000',
+        map     = 'm8000',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8010',
+        map     = 'm8010',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8100',
+        map     = 'm8100',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8110',
+        map     = 'm8110',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8200',
+        map     = 'm8200',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8210',
+        map     = 'm8210',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8300',
+        map     = 'm8300',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8310',
+        map     = 'm8310',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8400',
+        map     = 'm8400',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm8410',
+        map     = 'm8410',
         bgmId   = 371,
     ),
     MapBgmTableData(
-        mapId   = 'm9000',
+        map     = 'm9000',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9001',
+        map     = 'm9001',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9002',
+        map     = 'm9002',
         bgmId   = 912,
     ),
     MapBgmTableData(
-        mapId   = 'm9010',
+        map     = 'm9010',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9011',
+        map     = 'm9011',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9020',
+        map     = 'm9020',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9021',
+        map     = 'm9021',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9030',
+        map     = 'm9030',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9031',
+        map     = 'm9031',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9040',
+        map     = 'm9040',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9041',
+        map     = 'm9041',
         bgmId   = 372,
     ),
     MapBgmTableData(
-        mapId   = 'm9050',
+        map     = 'm9050',
         bgmId   = 715,
     ),
     MapBgmTableData(
-        mapId   = 'm9051',
+        map     = 'm9051',
         bgmId   = 715,
     ),
     MapBgmTableData(
-        mapId   = 'm9060',
+        map     = 'm9060',
         bgmId   = 715,
     ),
     MapBgmTableData(
-        mapId   = 'm9061',
+        map     = 'm9061',
         bgmId   = 715,
     ),
     MapBgmTableData(
-        mapId   = 'm9100',
+        map     = 'm9100',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'm9101',
+        map     = 'm9101',
         bgmId   = 715,
     ),
     MapBgmTableData(
-        mapId   = 'e0000',
+        map     = 'e0000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0010',
+        map     = 'e0010',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0110',
+        map     = 'e0110',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0200',
+        map     = 'e0200',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0300',
+        map     = 'e0300',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0400',
+        map     = 'e0400',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0500',
+        map     = 'e0500',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0600',
+        map     = 'e0600',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0610',
+        map     = 'e0610',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0700',
+        map     = 'e0700',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0800',
+        map     = 'e0800',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'e0900',
+        map     = 'e0900',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v0000',
+        map     = 'v0000',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0010',
+        map     = 'v0010',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0020',
+        map     = 'v0020',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0030',
+        map     = 'v0030',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0040',
+        map     = 'v0040',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0050',
+        map     = 'v0050',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v0400',
+        map     = 'v0400',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v2000',
+        map     = 'v2000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v2010',
+        map     = 'v2010',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v3000',
+        map     = 'v3000',
         bgmId   = 173,
     ),
     MapBgmTableData(
-        mapId   = 'v3010',
+        map     = 'v3010',
         bgmId   = 173,
     ),
     MapBgmTableData(
-        mapId   = 'v3020',
+        map     = 'v3020',
         bgmId   = 173,
     ),
     MapBgmTableData(
-        mapId   = 'v3030',
+        map     = 'v3030',
         bgmId   = 173,
     ),
     MapBgmTableData(
-        mapId   = 'v3090',
+        map     = 'v3090',
         bgmId   = 173,
     ),
     MapBgmTableData(
-        mapId   = 'v5000',
+        map     = 'v5000',
         bgmId   = 911,
     ),
     MapBgmTableData(
-        mapId   = 'v5090',
+        map     = 'v5090',
         bgmId   = 911,
     ),
     MapBgmTableData(
-        mapId   = 'v6000',
+        map     = 'v6000',
         bgmId   = 165,
     ),
     MapBgmTableData(
-        mapId   = 'v6090',
+        map     = 'v6090',
         bgmId   = 536,
     ),
     MapBgmTableData(
-        mapId   = 'v7000',
+        map     = 'v7000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v7090',
+        map     = 'v7090',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v8000',
+        map     = 'v8000',
         bgmId   = 502,
     ),
     MapBgmTableData(
-        mapId   = 'v8010',
+        map     = 'v8010',
         bgmId   = 502,
     ),
     MapBgmTableData(
-        mapId   = 'v8020',
+        map     = 'v8020',
         bgmId   = 502,
     ),
     MapBgmTableData(
-        mapId   = 'v8090',
+        map     = 'v8090',
         bgmId   = 502,
     ),
     MapBgmTableData(
-        mapId   = 'v4000',
+        map     = 'v4000',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v4010',
+        map     = 'v4010',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v4020',
+        map     = 'v4020',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v4030',
+        map     = 'v4030',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v4040',
+        map     = 'v4040',
         bgmId   = 2,
     ),
     MapBgmTableData(
-        mapId   = 'v4200',
+        map     = 'v4200',
         bgmId   = 2,
     ),
 ]
