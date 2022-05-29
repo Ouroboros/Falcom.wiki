@@ -13,6 +13,8 @@
   * Data: `text\*.tbl`
 * Execute the generated `.py` files, which will regenerate the corresponding binaries
 * Currently supports
+  * [Trails in the Sky FC / Sora no Kiseki FC / 空の軌跡 FC](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED6)
+  * [Trails in the Sky SC / Sora no Kiseki SC / 空の軌跡 SC](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED62)
   * [Trails of Cold Steel 3 / Sen no Kiseki Ⅲ / 閃の軌跡 Ⅲ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [Trails of Cold Steel 4 / Sen no Kiseki IV / 閃の軌跡 Ⅳ](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
   * [Trails into Reverie / Hajimari no Kiseki / 創の軌跡](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
