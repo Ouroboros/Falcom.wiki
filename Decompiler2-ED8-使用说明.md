@@ -13,6 +13,8 @@
   * 数据: `text\*.tbl`
 * 执行`.py`文件，会重新生成对应的二进制文件
 * 目前支持
+  * [空之轨迹 FC](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED6)
+  * [空之轨迹 SC](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED62)
   * [闪之轨迹3](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED83)
   * [闪之轨迹4](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED84)
   * [创之轨迹](https://github.com/Ouroboros/Falcom/tree/master/Decompiler2/Falcom/ED85)
